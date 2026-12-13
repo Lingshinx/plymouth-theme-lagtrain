@@ -22,7 +22,7 @@
           packages.default = pkgs.callPackage ./. {};
         };
         flake.overlays.default = final: prev: {
-          plymouth-theme-lagtrain = final.callPackage ./. {};
+          plymouth-lagtrain-theme = final.callPackage ./. {};
         };
       });
 }
